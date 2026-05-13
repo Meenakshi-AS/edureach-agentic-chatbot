@@ -1,0 +1,24 @@
+# Node
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+server/.env
+
+# Build folders
+dist/
+build/
+
+# Logs
+npm-debug.log*
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Coverage
+coverage/
